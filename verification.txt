@@ -1,0 +1,16 @@
+Vertices: 36; edges: 69; connected: yes
+Triangles: 0; 4-cycles: 0; girth: 5
+Degree frequencies: {1: 5, 2: 6, 3: 6, 4: 6, 5: 6, 7: 7}
+Unique mode: 7
+Total dominating set: [0, 1, 2, 3, 4, 5, 6]
+Pairwise disjoint open neighborhoods:
+  19: [0]
+  24: [3]
+  28: [4]
+  34: [6]
+  23: [2, 16, 20]
+  32: [5, 7, 21, 25]
+  21: [1, 18, 22, 29, 32]
+Exact total domination number: 7
+Conjectured lower bound: 8
+PASS: Graffiti.pc Conjecture 253 fails (7 < 8).
