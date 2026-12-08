@@ -6,11 +6,11 @@ A connected simple graph on 36 vertices and 69 edges has girth five, a unique de
 
 Ermelinda DeLaViña, *Written on the Wall II — Conjectures of Graffiti.pc*, Conjecture 253, announced 23 February 2007. [Official catalogue](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html) · [PDF, p. 147](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=147).
 
-For a graph $G$, let $N(v)$ denote the open neighborhood of $v$. A total dominating set is a subset $D$ of vertices with $N(v)\cap D\ne\varnothing$ for every vertex $v$, including members of $D$. Its minimum possible size is $\gamma_t(G)$. Let $\operatorname{mode}_{\min}(G)$ be the smallest degree among those occurring with maximum frequency.
+For a graph $G$, let $N(v)$ denote the open neighborhood of $v$. A total dominating set is a subset $D$ of vertices with $N(v)\cap D\ne\varnothing$ for every vertex $v$, including members of $D$. Its minimum possible size is $\gamma_t(G)$. Let $\mathrm{mode}_{\min}(G)$ be the smallest degree among those occurring with maximum frequency.
 
 Conjecture 253 asserts that every simple connected graph of girth at least five satisfies
 
-$$\gamma_t(G)\ge 1+\operatorname{mode}_{\min}(G).$$
+$$\gamma_t(G)\ge 1+\mathrm{mode}_{\min}(G).$$
 
 The catalogue lists the conjecture as open and notes that Desormeaux and Henning proved the inequality for girth at least seven. The construction here has girth exactly five and does not contradict their restricted theorem.
 
@@ -59,7 +59,7 @@ Consequently the graph has girth exactly five. The included standalone verifier 
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Frequency | 5 | 6 | 6 | 6 | 6 | 0 | 7 |
 
-Thus the unique degree mode is seven, and $\operatorname{mode}_{\min}(G)=7$. The degree sum is 138, agreeing with the 69 edges.
+Thus the unique degree mode is seven, and $\mathrm{mode}_{\min}(G)=7$. The degree sum is 138, agreeing with the 69 edges.
 
 ## Exact total domination number
 
@@ -99,7 +99,7 @@ All seven sets are nonempty and pairwise disjoint. Therefore $\gamma_t(G)\ge7$. 
 
 ## Conclusion
 
-$$\gamma_t(G)=7<8=1+\operatorname{mode}_{\min}(G).$$
+$$\gamma_t(G)=7<8=1+\mathrm{mode}_{\min}(G).$$
 
 All of the original hypotheses hold, and the conclusion fails. Thus Graffiti.pc Conjecture 253 is false. This example attains equality in the related inequality without the additional one; it does not disprove Conjecture 252 or establish a replacement bound for all graphs. No claim of minimum counterexample order is made.
 
